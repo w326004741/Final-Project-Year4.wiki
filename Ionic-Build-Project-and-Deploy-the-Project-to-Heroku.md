@@ -1,5 +1,5 @@
 ## How to Deploy the Project to Heroku
-
+###### 2018-03-04 16:09:40
 1. ionic build (cd your project folder in terminal or cmd -> type in ionic build)
 2. `git add .` -> ` git commit -m 'your comments'` -> `git push origin master` (upload to github)
 3. Open Heroku go to your personal project -> choose Deploy -> Deployment method choose GitHub to connect -> 
