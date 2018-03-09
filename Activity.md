@@ -51,3 +51,6 @@ constructor(private fire: AngularFireAuth) {
 ```
 
 4. Ionic Build & Update GitHub & Deploy to Heroku ✅
+
+## 2018-03-09 17:42:51
+1. update resetpwd.html but no have function about resetpassword().
