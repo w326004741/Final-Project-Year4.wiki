@@ -54,3 +54,12 @@ constructor(private fire: AngularFireAuth) {
 
 ## 2018-03-09 17:42:51
 1. update resetpwd.html but no have function about resetpassword().
+
+## 2018-03-14 20:28:59 
+- how to re-install ios platform in ionic - https://dearsw.github.io/2016/11/11/ionic-%E5%BC%80%E5%8F%91/
+```
+1. ionic platform remove ios／android (先删掉原来的ios platform config文件)
+2. ionic platform add ios／android (再重新添加)
+```
+- cordova run --list --emulator (查看模拟器机型)
+- ionic cordova emulate ios --target="iPhone-6s" (改变模拟器机型)
