@@ -63,3 +63,18 @@ constructor(private fire: AngularFireAuth) {
 ```
 - cordova run --list --emulator (查看模拟器机型)
 - ionic cordova emulate ios --target="iPhone-6s" (改变模拟器机型)
+
+## 2018-03-19
+### How to hide/ remove the ion-tabs in ionic 3
+- https://stackoverflow.com/questions/48536354/how-to-hide-remove-the-ion-tabs-in-ionic-3
+- http://www.ionic.wang/article-index-id-89.html
+```ts
+import { App } from 'ionic-angular';           //1.引入App类
+ 
+   constructor(private app:App) {}                 //2.声明初始化app对象
+ 
+   this.app.getRootNav().push(nextPage);       //3.调用this.app.getRootNav() 从根页面跳转就可以了
+   or 
+   this.app.getRootNav().setRoot(Login);
+
+```
